@@ -1,0 +1,37 @@
+# Root-level (for secrets and build artifacts)
+client_secret_*
+
+# Node.js dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Environment files
+backend/.env
+frontend/.env
+
+# Logs
+backend/logs/
+frontend/logs/
+*.log
+
+# Dependency lock files (optional, only if you don't want to version them)
+# backend/package-lock.json
+# frontend/package-lock.json
+
+# Build output
+frontend/dist/
+backend/dist/
+backend/build/
+frontend/build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Other temp files
+*.tmp
+*.swp
